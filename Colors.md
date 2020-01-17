@@ -1,4 +1,5 @@
-For MaterialApp Flutter provides a set of material colors, you can see all of them in docs:  https://api.flutter.dev/flutter/material/Colors-class.html
+For MaterialApp Flutter provides a set of material colors, you can see all of them in docs:  https://api.flutter.dev/flutter/material/Colors-class.html  
+It seems like the set of colors is the same as in [the color system of material design](https://material.io/design/color/the-color-system.html#)
 
 You can use them like this: 
 ```dart
