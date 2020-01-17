@@ -5,7 +5,7 @@ You can use them like this:
 ```dart
 backgroundColor: Colors.blueGrey.shade200
 ```
-or, which is equivalent 
+or, which is equivalent, like this: 
 ```dart
 backgroundColor: Colors.blueGrey[200]
 ```
