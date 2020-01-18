@@ -20,17 +20,10 @@ Then you need to create a folder in the Flutter project directory and move `.ttf
 
 Then you can use the font like this 
 ```dart
-       Container(
-          child: Text(
-              'Singed in as ' + userName,
-              style: TextStyle(
-                fontSize: 20.0,
-                fontWeight: FontWeight.bold,
-                letterSpacing: 2.0,
-                color: Colors.red.shade700,
-                fontFamily: 'IndieFlower',
-              ),
-          ),
-         ...
-        ),
+Text(
+  'Singed in as ' + userName,
+  style: TextStyle(
+    fontFamily: 'IndieFlower',
+  ),
+),
 ```
