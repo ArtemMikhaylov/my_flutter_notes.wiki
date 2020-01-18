@@ -18,3 +18,16 @@ Icon(
   size: 36.0,
 )
 ```
+
+# Buttons
+Button with icon and text
+```dart
+RaisedButton.icon(
+  onPressed: (){},
+  icon: Icon(
+    Icons.mail,
+  ),
+  label: Text('sent email'),
+  color: Colors.amber,
+)
+```
