@@ -40,7 +40,7 @@ RaisedButton.icon(
 )
 ```
 IconButton aka Android ImageButton
-```
+```dart
 IconButton(
   onPressed: () {},
   icon: Icon(
