@@ -4,3 +4,7 @@ Image(
   image: NetworkImage('https://images.unsplash.com/photo-1579225056425'),
 ),
 ```
+or shorter
+```dart
+Image.network('https://images.unsplash.com/photo-1579225056425'),
+```
