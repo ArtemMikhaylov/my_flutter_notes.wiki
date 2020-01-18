@@ -17,3 +17,20 @@ You can download custom font from [fonts.google.com](https://fonts.google.com/)
 Then you need to create a folder in the Flutter project directory and move `.ttf` file in this folder. Add custom font in `pubspec.yaml` like this. (NOTE! Indents are matter in `pubspec.yaml` !) 
 
 ![img](https://i.ibb.co/349R3gB/custom-font.png[)
+
+Then you can use the font like this 
+```dart
+       Container(
+          child: Text(
+              'Singed in as ' + userName,
+              style: TextStyle(
+                fontSize: 20.0,
+                fontWeight: FontWeight.bold,
+                letterSpacing: 2.0,
+                color: Colors.red.shade700,
+                fontFamily: 'IndieFlower',
+              ),
+          ),
+         ...
+        ),
+```
