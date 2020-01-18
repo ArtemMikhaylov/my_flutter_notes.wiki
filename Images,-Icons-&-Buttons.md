@@ -20,6 +20,14 @@ Icon(
 ```
 
 # Buttons
+Button with text
+```dart
+FlatButton(
+  onPressed: () {},
+  child: Text('Tadaaam!'),
+  color: Colors.purple,
+),
+```
 Button with icon and text
 ```dart
 RaisedButton.icon(
@@ -29,5 +37,16 @@ RaisedButton.icon(
   ),
   label: Text('sent email'),
   color: Colors.amber,
+)
+```
+IconButton aka Android ImageButton
+```
+IconButton(
+  onPressed: () {},
+  icon: Icon(
+    Icons.access_time,
+  ),
+  color: Colors.pink,
+  iconSize: 48.0,
 )
 ```
