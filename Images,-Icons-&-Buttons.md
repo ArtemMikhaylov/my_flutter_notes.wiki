@@ -8,9 +8,20 @@ or shorter
 ```dart
 Image.network('https://images.unsplash.com/photo-1579225056425'),
 ```
-To add images from assets (aka assets & resources in Android) you should create a folder in the project directory and put files in it. If you need images/icons for different screen densities, you have to create subfolders with names: `1.5x`, `2.0x` , etc. You also have to declare the main folder in `pybspec.yaml` file.
+To add images from assets (aka assets & resources in Android) you should create a folder in the project directory and put files in it. If you need images/icons for different screen densities, you have to create subfolders with names: `1.5x`, `2.0x`, etc. You also have to declare the main folder in `pybspec.yaml` file.
 
 ![img](https://i.ibb.co/jwd7qcK/images.png)
+
+And from code:
+```dart
+Image(
+  image: AssetImage('images/logo.png'),
+),
+```
+or shorter
+```dart
+Image.asset('images/logo.png'),
+```
 
 
 # Icons
