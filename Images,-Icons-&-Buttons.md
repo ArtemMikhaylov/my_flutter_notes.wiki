@@ -23,6 +23,7 @@ or shorter
 Image.asset('images/logo.png'),
 ```
 
+See also: [Image (Flutter Widget of the Week)](https://www.youtube.com/watch?v=7oIAs-0G4mw)
 
 # Icons
 Flutter has the set of material icons that you can use
