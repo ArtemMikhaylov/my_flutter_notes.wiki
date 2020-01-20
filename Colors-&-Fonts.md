@@ -11,7 +11,7 @@ or, which is equivalent, like this:
 ```dart
 backgroundColor: Colors.blueGrey[200]
 ```
-### custom color
+### Custom color
 See [Color class docs](https://api.flutter.dev/flutter/dart-ui/Color-class.html)
 
 You can't create an integer color from hex string (#F4F3FD) like in Java Android (`Color.parse("#F4F3FD")`), but it is not a problem unless you need to use hex string colors dynamically (for example you receive them from a REST API). 
