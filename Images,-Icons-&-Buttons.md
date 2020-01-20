@@ -55,6 +55,13 @@ RaisedButton.icon(
   color: Colors.amber,
 )
 ```
+Capsule button (https://stackoverflow.com/a/55983602/3165400)
+```dart
+shape: RoundedRectangleBorder(
+  borderRadius: BorderRadius.circular(50),
+),
+```
+
 IconButton aka Android ImageButton
 ```dart
 IconButton(
