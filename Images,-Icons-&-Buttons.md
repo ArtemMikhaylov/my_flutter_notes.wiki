@@ -73,3 +73,18 @@ IconButton(
   iconSize: 48.0,
 )
 ```
+# Vector, SVG
+there's a library https://pub.dev/packages/flutter_svg
+```dart
+RaisedButton.icon(
+  onPressed: (){},
+  icon: SvgPicture.asset('images/ic_facebook.svg'),
+  label: Text(
+    'Facebook',
+     style: TextStyle(
+       color: Colors.white,
+     ),
+    ),
+   color: Colors.blue.shade700,
+),
+```
