@@ -51,7 +51,7 @@ FlatButton(
   color: Colors.purple,
 ),
 ```
-Button with icon and text
+Button with icon and text  (but this way it is not possible to align icon to the left. Both, icon and text will be aligned to center)
 ```dart
 RaisedButton.icon(
   onPressed: (){},
@@ -62,6 +62,44 @@ RaisedButton.icon(
   color: Colors.amber,
 )
 ```
+More flexible way, with icon alignment to the left.
+```dart
+Padding(
+  padding: const EdgeInsets.all(8.0),
+    child: Container(
+      child: FlatButton(
+        onPressed: (){},
+        child: Stack(
+          children: <Widget>[
+            Align(
+              alignment: Alignment.centerLeft,
+              child: SvgPicture.asset(
+                'images/ic_google.svg',
+                color: Colors.white,
+              ),
+            ),
+            Align(
+              alignment: Alignment.center,
+                child: Text(
+                  'Google',
+                   style: TextStyle(
+                     color: Colors.white,
+                   ),
+                ),
+             )
+          ],
+        ),
+        color: Colors.red.shade500,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(50),
+        ),
+      ),
+      width: 260,
+      height: 50,
+    ),
+),
+```
+
 Capsule button (https://stackoverflow.com/a/55983602/3165400)
 ```dart
 shape: RoundedRectangleBorder(
