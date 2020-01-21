@@ -4,7 +4,7 @@
 * `Container` 
     * with `width: MediaQuery.of(context).size.width` we use to make both body Column and its child to match_parent by width. `Column` doesn't have a `with` attribute. Only the first child matches the parent. All others still wrap_content by default, and gravity center horizontal by default.  
     * And to set a background color (`Column` doesn't have such an attribute). 
-    * To set margin, neither `column` nor `Image` doesn't have the `margin` attribute. Container wraps child with `Padding` widget. See more https://stackoverflow.com/a/53679108/3165400
+    * To set margin, neither `column` nor `Image` doesn't have the `margin` attribute. In a more general case, you should wrap widget with `Padding` widget to set paddings. `Container` however has both, margin and padding attributes. Possibly padding attribute just wraps child widget with `Padding` widget.  See more https://stackoverflow.com/a/53679108/3165400
 ```dart
 body: Column(
   children: <Widget>[
