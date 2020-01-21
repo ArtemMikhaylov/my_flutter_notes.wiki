@@ -1,7 +1,7 @@
 * [Images](#images)
 * [Icons](#icons)
 * [Buttons](#buttons)
-* [Vector, SVG](#vector)
+* [Vector, SVG](#vector-svg)
 
 # Images
 
