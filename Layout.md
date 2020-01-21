@@ -1,7 +1,7 @@
-In this example:  
+### Example #1:  
 * `Column` - is aka LinearLayout with vertical orientation, wrap_content by default, 
 * `Expanded` - it's like we set weight for the child of the LinearLayout, 1 by default. 
-* `Container` with `width: MediaQuery.of(context).size.width` we use to make both body Column and its child to match_parent by width, and to set a background color (`Column` doesn't have such an attribute).
+* `Container` with `width: MediaQuery.of(context).size.width` we use to make both body Column and its child to match_parent by width. And to set a background color (`Column` doesn't have such an attribute).
 ```dart
 body: Column(
   children: <Widget>[
