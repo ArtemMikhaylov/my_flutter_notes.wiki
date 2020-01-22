@@ -1,3 +1,14 @@
+# Screen orientation
+* https://stackoverflow.com/a/56575657/3165400
+For android just add this to `MainActivity` in `Manifest`
+```xml
+android:screenOrientation="portrait"
+```
+And for ios, set portrait orientation in XCode
+
+
+# Layout
+
 ### Example #1:  
 * `Column` - is aka LinearLayout with vertical orientation, wrap_content by default, 
 * `Expanded` - it's like we set weight for the child of the LinearLayout, 1 by default. 
