@@ -120,6 +120,7 @@ IconButton(
 ```
 # Vector, SVG
 there's a library https://pub.dev/packages/flutter_svg
+* If you want to change color of svg icon programitically, you should add svg with full opacity.
 ```dart
 RaisedButton.icon(
   onPressed: (){},
