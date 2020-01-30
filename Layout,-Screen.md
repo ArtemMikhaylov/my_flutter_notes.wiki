@@ -9,6 +9,10 @@ And for ios, set portrait orientation in XCode
 
 # Layout
 
+It looks like basically all Flutter widgets wrap their content (Maybe with some exceptions like `Expanded`, `Scaffold` or smth.).
+
+
+
 ### Example #1:  
 * `Column` - is aka LinearLayout with vertical orientation, wrap_content by default, 
 * `Expanded` - it's like we set weight for the child of the LinearLayout, 1 by default. 
