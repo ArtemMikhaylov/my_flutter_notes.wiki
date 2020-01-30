@@ -9,6 +9,7 @@ And for ios, set portrait orientation in XCode
 
 # Screen size, Widget size, Available space
 * See `LayoutBuilder` https://www.youtube.com/watch?v=IYDVcriKjsw 
+* See `MediaQuery` https://www.youtube.com/watch?v=A3WrA4zAaPw
 
 # Layout
 * `Container` or `Scaffold` as screen root widget will match parent. 
