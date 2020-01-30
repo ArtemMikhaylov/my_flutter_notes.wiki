@@ -8,7 +8,8 @@ And for ios, set portrait orientation in XCode
 
 
 # Layout
-* `Container` or `Scaffold` as root widget will match parent. 
+* `Container` or `Scaffold` as screen root widget will match parent. 
+* `Row` and `Column` as root widgets, I don't see any way to check how they draw themselves as screen root widgets since they have no `backgroundColor` attribute. 
 
 
 * WELL, IT SEEMS LIKE I'M WRONG WITH THIS: It looks like basically all Flutter widgets wrap their content (Maybe with some exceptions like `Expanded`, `Scaffold` or smth.).
