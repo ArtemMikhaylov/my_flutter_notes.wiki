@@ -12,9 +12,6 @@ And for ios, set portrait orientation in XCode
 * `Row` and `Column` (and any others which have no `backgroundColor` attribute) as root widgets: I don't see any way to reliably check how they draw themselves as screen root widgets since they have no `backgroundColor` attribute. 
 
 
-* WELL, IT SEEMS LIKE I'M WRONG WITH THIS: It looks like basically all Flutter widgets wrap their content (Maybe with some exceptions like `Expanded`, `Scaffold` or smth.).
-
-
 
 ### Example #1:  
 * `Column` - is aka LinearLayout with vertical orientation, wrap_content by default, 
