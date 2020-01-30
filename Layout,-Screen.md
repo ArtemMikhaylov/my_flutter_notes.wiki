@@ -7,6 +7,9 @@ android:screenOrientation="portrait"
 And for ios, set portrait orientation in XCode
 
 
+# Screen size, Widget size, Available space
+* See `LayoutBuilder` https://www.youtube.com/watch?v=IYDVcriKjsw 
+
 # Layout
 * `Container` or `Scaffold` as screen root widget will match parent. 
 * `Row` and `Column` (and any others which have no `backgroundColor` attribute) as root widgets: I don't see any way to reliably check how they draw themselves as screen root widgets since they have no `backgroundColor` attribute. 
