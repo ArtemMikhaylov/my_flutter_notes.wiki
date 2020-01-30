@@ -8,8 +8,10 @@ And for ios, set portrait orientation in XCode
 
 
 # Layout
+* It looks like root widget is always matching the parent (e.g. screen). 
+  _ (tested with `Container`)_
 
-* It looks like basically all Flutter widgets wrap their content (Maybe with some exceptions like `Expanded`, `Scaffold` or smth.).
+* WELL, IT SEEMS LIKE I'M WRONG WITH THIS: It looks like basically all Flutter widgets wrap their content (Maybe with some exceptions like `Expanded`, `Scaffold` or smth.).
 
 
 
