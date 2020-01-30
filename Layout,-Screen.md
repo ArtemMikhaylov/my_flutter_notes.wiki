@@ -9,7 +9,7 @@ And for ios, set portrait orientation in XCode
 
 # Layout
 
-It looks like basically all Flutter widgets wrap their content (Maybe with some exceptions like `Expanded`, `Scaffold` or smth.).
+* It looks like basically all Flutter widgets wrap their content (Maybe with some exceptions like `Expanded`, `Scaffold` or smth.).
 
 
 
