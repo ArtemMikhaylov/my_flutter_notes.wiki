@@ -5,7 +5,7 @@ var image = {
   'url': '//path/to/saturn.jpg'
 };
 ```
-For each sycle ?
+For each cycle?
 ```dart
 for (var object in flybyObjects) {
   print(object);
