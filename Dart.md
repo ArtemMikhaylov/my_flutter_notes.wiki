@@ -94,3 +94,13 @@ Future<void> printWithDelay(String message) {
     return future;
   }
 ```
+
+Это вообще что такое?
+```dart
+Stream<String> report(Spacecraft craft, Iterable<String> objects) async* {
+  for (var object in objects) {
+    await Future.delayed(oneSecond);
+    yield '${craft.name} flies by $object';
+  }
+}
+```
