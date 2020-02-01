@@ -31,3 +31,10 @@ Instead of constructors overloading dart has named constructors:
   // Named constructor that forwards to the default one.
   Spacecraft.unlaunched(String name) : this(name, null);
 ```
+```dart
+class Orbiter extends Spacecraft {
+  num altitude;
+  Orbiter(String name, DateTime launchDate, this.altitude)
+      : super(name, launchDate);
+}
+```
