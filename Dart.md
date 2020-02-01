@@ -8,7 +8,7 @@
 * everything is **public** by default
 * private is prefix `_` to the name
 
-What is good about it, is if you will decide to make variable private, and add a getter, the outside code won't be changed, still the same `bicycle.speed` (no need to change it to `bicycle.getSpeed() or `bicycle.speed()` like in java) because of `get` identifier. 
+What is good about it, is if you will decide to make variable private, and add a getter, the outside code won't be changed, still the same `bicycle.speed` (no need to change it to `bicycle.getSpeed() or `bicycle.speed()` like in java) because of `get` identifier.  (And the same with setters?)
 ```dart
   int _speed = 0;
   int get speed => _speed;
