@@ -32,6 +32,13 @@ A shorthand => (arrow) syntax is handy for functions that contain a single state
 //for each cycle, wich takes function as parameter, (and 'print' takes object as parameter?) 
 flybyObjects.where((name) => name.contains('turn')).forEach(print);
 ```
+
+# Constructors
+Constructor with no body is valid in Dart
+```dart
+Bicycle(this.cadence, this.speed, this.gear);
+```
+
 Instead of constructors overloading dart has named constructors:
 ```dart
   // Constructor, with syntactic sugar for assignment to members.
