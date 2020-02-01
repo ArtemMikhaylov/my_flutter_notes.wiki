@@ -85,6 +85,8 @@ Future<void> printWithDelay(String message) {
   });
 }
 //я бы лучше написал вот так вот (надо будет проверить эквивалентно ли это)
+//так гораздо понятнееб '.then() - это по сути колбэк в который мы передаем анонимную 
+//функцию? но что значит нижнее подчеркивание в параметрах?
   Future<void> printWithDelay(String message) {
     Future future = Future.delayed(Duration(seconds: 1)).then((_) {
       print(message);
