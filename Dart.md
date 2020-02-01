@@ -38,3 +38,18 @@ class Orbiter extends Spacecraft {
       : super(name, launchDate);
 }
 ```
+Mixins
+https://dart.dev/samples#mixins
+Добавляет к классу методы и функции другого класса
+```dart
+class Piloted {
+  int astronauts = 1;
+  void describeCrew() {
+    print('Number of astronauts: $astronauts');
+  }
+}
+
+class PilotedCraft extends Spacecraft with Piloted {
+  // ···
+}
+```
