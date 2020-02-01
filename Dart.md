@@ -10,7 +10,8 @@
 ***
 
 # Variables
-If you know that a variable's value won't change, you can use `final` instead of `var`
+* Uninitialized variables (even numbers) have the value `null`
+* If you know that a variable's value won't change, you can use `final` instead of `var`
 
 
 Map in dart? 
