@@ -11,3 +11,12 @@ for (var object in flybyObjects) {
   print(object);
 }
 ```
+A shorthand => (arrow) syntax is handy for functions that contain a single statement. This syntax is especially useful when passing anonymous functions as arguments:
+```dart
+//As I understand: where() takes function as parameter, 
+//in this case we declare anonymus function with 'name' parameter 
+//(we skip Type of name (WTF? how this even consider as good thing for any language?!?))
+//and then we call 'forEach' for result returned by 'where'.  'forEach' it's like reactive way of 
+//for each cycle, wich takes function as parameter, (and 'print' takes object as parameter?) 
+flybyObjects.where((name) => name.contains('turn')).forEach(print);
+```
