@@ -61,3 +61,34 @@ class MockSpaceship implements Spacecraft {
   // ···
 }
 ```
+# Async
+https://dart.dev/samples#async
+
+С использованием async await подхода
+```dart
+const oneSecond = Duration(seconds: 1);
+// ···
+Future<void> printWithDelay(String message) async {
+  //Ждйм колбэк через секунду (наверное пустой коблэк, 
+  //т.е. как будто (а может так и есть) стартуется побочный поток, который усыпляется на секунду, 
+  //и следом возвращает колбэк, и мы двигаемся дальше по коду в основном потоке)
+  await Future.delayed(oneSecond);
+  print(message);
+}
+```
+The method above is equivalent to:
+```dart
+//здесь синтаксис не понятен. Видимо из за того чо весь код после return, 
+Future<void> printWithDelay(String message) {
+  return Future.delayed(oneSecond).then((_) {
+    print(message);
+  });
+}
+//я бы лучше написал вот так вот (надо будет проверить эквивалентно ли это)
+  Future<void> printWithDelay(String message) {
+    Future future = Future.delayed(Duration(seconds: 1)).then((_) {
+      print(message);
+    });
+    return future;
+  }
+```
