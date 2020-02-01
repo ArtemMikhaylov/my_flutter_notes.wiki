@@ -53,3 +53,11 @@ class PilotedCraft extends Spacecraft with Piloted {
   // ···
 }
 ```
+
+Dart has no interface keyword. Instead, all classes implicitly define an interface. 
+Therefore, you can implement any class.
+```dart
+class MockSpaceship implements Spacecraft {
+  // ···
+}
+```
