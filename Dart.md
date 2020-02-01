@@ -7,8 +7,10 @@
 # Access identifiers
 * everything is **public** by default
 
-
 ***
+
+# Variables
+If you know that a variable's value won't change, you can use `final` instead of `var`
 
 
 Map in dart? 
