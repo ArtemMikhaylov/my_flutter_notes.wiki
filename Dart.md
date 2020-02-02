@@ -158,3 +158,8 @@ try {
   flybyObjects.clear();
 }
 ```
+# Strings
+`$wisth` and `$height` - variables, `${origin.x}, ${origin.y}` - variables of object `origin`
+```dart
+'Origin: (${origin.x}, ${origin.y}), width: $width, height: $height'
+```
