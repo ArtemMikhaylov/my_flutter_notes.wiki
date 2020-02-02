@@ -19,6 +19,36 @@ What is good about it, is if you will decide to make variable private, and add a
   int _speed = 0;
   int get speed => _speed;
 ```
+The classic getters and setters in Dart (`set` and `get` identifiers are in use)
+```Dart
+class MyClass {
+  int _aProperty = 0;
+
+  int get aProperty => _aProperty;
+
+  set aProperty(int value) {
+    if (value >= 0) {
+      _aProperty = value;
+    }
+  }
+}
+```
+Another example. You can also use a getter to define a computed property:
+```dart
+class MyClass {
+  List<int> _values = [];
+
+  void addValue(int value) {
+    _values.add(value);
+  }
+
+  // A computed property.
+  int get count {
+    return _values.length;
+  }
+}
+```
+
 ***
 
 # Variables
