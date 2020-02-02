@@ -162,6 +162,8 @@ NonNegativePoint(this.x, this.y)
 
 
 # Factory constructor
+Dart supports factory constructors, which can return subtypes or even null.
+
 So we create a subclass of `Shape` like we create a `Shape` with parameter. https://codelabs.developers.google.com/codelabs/from-java-to-dart/#3
 ```dart
 abstract class Shape {
