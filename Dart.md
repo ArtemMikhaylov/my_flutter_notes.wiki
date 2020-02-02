@@ -285,3 +285,18 @@ values.map(scream).forEach(print);
 //take - take three objects
 values.skip(1).take(3).map(scream).forEach(print);
 ```
+
+# Cascades
+https://dart.dev/codelabs/dart-cheatsheet#cascades
+
+```dart
+//invokes someMethod() on myObject, 
+//but the result of the expression isn’t the return value — it’s a reference to myObject! 
+myObject..someMethod()
+
+//This way you can do smth like this
+myObject
+  ..name = 'Nick'
+  ..age = 23
+  ..commit();
+```
