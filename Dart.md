@@ -124,6 +124,19 @@ Rectangle({this.origin = const Point(0, 0), this.width = 0, this.height = 0});
 Optional parameters in constructors have to be supplied with default values. 
 The specified default must be a compile-time constant.
 
+Using `this` with named parameters: 
+
+Property names become the names of the parameters:
+```dart
+MyColor({this.red, this.green, this.blue});
+``` 
+For optional parameters, default values work as expected:
+```dart
+MyColor([this.red = 0, this.green = 0, this.blue = 0]);
+// or
+MyColor({this.red = 0, this.green = 0, this.blue = 0});
+```
+
 ***
 # Factory constructor
 So we create a subclass of `Shape` like we create a `Shape` with parameter. https://codelabs.developers.google.com/codelabs/from-java-to-dart/#3
