@@ -208,13 +208,24 @@ In Dart, even functions are objects and have a type, Function.
 
 The following example uses imperative (not functional-style) code:
 ```dart
-//'a' * length - yeah, you can do that, as result 'a' will be in this place of a string a 'length' times!
+//'a' * length - yeah, you can do that, 
+//as a result, 'a' will be in this place of a string a 'length' times!
 String scream(int length) => "A${'a' * length}h!";
 
 main() {
   final values = [1, 2, 3, 5, 10, 50];
+  //imperative style
   for (var length in values) {
     print(scream(length));
   }
 }
+```
+The same in functional style
+```dart
+values.map(scream).forEach(print);
+```
+```dart
+//skip - skip one object, e.g. start from second object
+//take - take three objects
+values.skip(1).take(3).map(scream).forEach(print);
 ```
