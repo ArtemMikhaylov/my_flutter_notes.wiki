@@ -3,6 +3,7 @@
 * [Variables](#variables)
 * [Optional parameters](#optional-parameters)
 * [Async](#async)
+* [Exceptions](#exceptions)
 * [interfaces](#interfaces)
 * [Constructors](#constructors)
 * [Strings](#strings)
@@ -223,23 +224,40 @@ Stream<String> report(Spacecraft craft, Iterable<String> objects) async* {
 ```
 
 # Exceptions
-You can throw a string as exception
+https://dart.dev/codelabs/dart-cheatsheet#exceptions
+
+* At Dart, methods don’t declare which exceptions they might throw, and you aren’t required to catch any exceptions.
+* `try` and `finally` are the same as in Java
+* Dart provides Exception and Error types, but you’re allowed to throw any non-null object:
 ```dart
-throw 'Can\'t create $type.';
+throw Exception('Something bad happened.');
+throw 'Waaaaaaah!';
 ```
-What is `on` ?
+ Use the on keyword to filter for specific exceptions by type, and the catch keyword to get a reference to the exception object
 ```dart
 try {
-  for (var object in flybyObjects) {
-    var description = await File('$object.txt').readAsString();
-    print(description);
-  }
-} on IOException catch (e) {
-  print('Could not describe object: $e');
-} finally {
-  flybyObjects.clear();
+  breedMoreLlamas();
+} on OutOfLlamasException {
+  // A specific exception
+  buyMoreLlamas();
+} on Exception catch (e) {
+  // Anything else that is an exception
+  print('Unknown exception: $e');
+} catch (e) {
+  // No specified type, handles all
+  print('Something really unknown: $e');
 }
 ```
+If you can’t completely handle the exception, use the rethrow keyword to propagate the exception:
+```dart
+try {
+  breedMoreLlamas();
+} catch (e) {
+  print('I was just trying to breed llamas!.');
+  rethrow;
+}
+```
+
 # Strings
 https://dart.dev/codelabs/dart-cheatsheet#string-interpolation
 
