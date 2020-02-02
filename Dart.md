@@ -217,6 +217,16 @@ dog ??= new Dog();
 print(1 ?? 3); // <-- Prints 1.
 print(null ?? 12); // <-- Prints 12.
 ```
+Conditinal property access https://dart.dev/codelabs/dart-cheatsheet#conditional-property-access
+```dart
+//the same as: (myObject != null) ? myObject.someProperty : null
+myObject?.someProperty
+
+//the same as: if(myObject != null)  
+//                if(myObject.someProperty != null) 
+//                    myObject.someProperty.someMethod();
+myObject?.someProperty?.someMethod()
+```
 
 # Functional programming
 In functional programming you can do things like [link](https://codelabs.developers.google.com/codelabs/from-java-to-dart/#5):
