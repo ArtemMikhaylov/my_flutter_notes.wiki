@@ -3,6 +3,7 @@
 * [Async](#async)
 * [Constructors](#constructors)
 * [Strings](#strings)
+* [Factory constructors](#factory-constructors)
 
 
 # Access identifiers
@@ -66,6 +67,25 @@ And coustructors with optional named parameters
 Rectangle({this.origin = const Point(0, 0), this.width = 0, this.height = 0});
 ```
 You have to supply optional parameters with default value. The specified default must be a compile-time constant.
+
+***
+# Factory constructor
+So we create a subclass of `Shape` like we create a `Shape` with parameter. https://codelabs.developers.google.com/codelabs/from-java-to-dart/#3
+```dart
+abstract class Shape {
+  factory Shape(String type) {
+    if (type == 'circle') return Circle(2);
+    if (type == 'square') return Square(2);
+    throw 'Can\'t create $type.';
+  }
+  num get area;
+}
+```
+```dart
+final circle = Shape('circle');
+final square = Shape('square');
+```
+
 
 ***
 
@@ -146,6 +166,10 @@ Stream<String> report(Spacecraft craft, Iterable<String> objects) async* {
 ```
 
 # Exceptions
+You can throw a string as exception
+```dart
+throw 'Can\'t create $type.';
+```
 What is `on` ?
 ```dart
 try {
@@ -163,4 +187,9 @@ try {
 `$wisth` and `$height` - variables, `${origin.x}, ${origin.y}` - variables of object `origin`
 ```dart
 'Origin: (${origin.x}, ${origin.y}), width: $width, height: $height'
+```
+```dart
+'Can\'t create $type.'
+//or
+"Can't create $type."
 ```
