@@ -137,7 +137,20 @@ MyColor([this.red = 0, this.green = 0, this.blue = 0]);
 MyColor({this.red = 0, this.green = 0, this.blue = 0});
 ```
 
-***
+# Initializer lists
+https://dart.dev/codelabs/dart-cheatsheet#initializer-lists
+
+Sometimes when you implement a constructor, you need to do some setup before the constructor body executes. For example, final fields must have values before the constructor body executes. Do this work in an initializer list, which goes between the constructor’s signature and its body:
+
+Honestly don't understand why we just don't do the same shit in the constructor body.
+```dart
+Point.fromJson(Map<String, num> json)
+    : x = json['x'],
+      y = json['y'] {
+  print('In Point.fromJson(): ($x, $y)');
+}
+```
+
 # Factory constructor
 So we create a subclass of `Shape` like we create a `Shape` with parameter. https://codelabs.developers.google.com/codelabs/from-java-to-dart/#3
 ```dart
