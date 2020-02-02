@@ -69,7 +69,18 @@ int sumUpToFive(int a, [int b, int c, int d, int e]) {//...}
 ```dart
 int sumUpToFive(int a, [int b = 2, int c = 3, int d = 4, int e = 5]) {//...}
 ```
-
+Optional named parameters
+```dart
+void printName(String firstName, String lastName, {String thirdName}) {
+  print('$firstName $lastName ${thirdName?? ''}');
+}
+```
+or with default value
+```dart
+void printName(String firstName, String lastName, {String suffix = ''}) {
+  print('$firstName $lastName $suffix');
+}
+```
 
 ***
 For each cycle?
@@ -109,7 +120,8 @@ And coustructors with optional named parameters
 ```dart
 Rectangle({this.origin = const Point(0, 0), this.width = 0, this.height = 0});
 ```
-You have to supply optional parameters with default value. The specified default must be a compile-time constant.
+Optional parameters in constructors have to be supplied with default values. 
+The specified default must be a compile-time constant.
 
 ***
 # Factory constructor
