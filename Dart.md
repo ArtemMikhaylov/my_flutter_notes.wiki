@@ -4,6 +4,7 @@
 * [Constructors](#constructors)
 * [Strings](#strings)
 * [Factory constructors](#factory-constructor)
+* [Null-aware operators](#null-aware-operators)
 * [Functional programming](#functional-programming)
 
 
@@ -187,14 +188,34 @@ try {
 }
 ```
 # Strings
+https://dart.dev/codelabs/dart-cheatsheet#string-interpolation
+
 `$wisth` and `$height` - variables, `${origin.x}, ${origin.y}` - variables of object `origin`
 ```dart
 'Origin: (${origin.x}, ${origin.y}), width: $width, height: $height'
 ```
 ```dart
+'${3 + 2}' //5
+'${"word".toUpperCase()}' //WORD
+'$myObject' //The value of myObject.toString()
+```
+```dart
 'Can\'t create $type.'
 //or
 "Can't create $type."
+```
+# Null-aware operators
+https://dart.dev/codelabs/dart-cheatsheet#null-aware-operators
+
+`??=` - assignment operator, which assigns a value to a variable only if that variable is currently null.
+```dart 
+//the same as: if(dog == null) dog = new Dog();
+dog ??= new Dog();
+```
+`??` - returns the expression on its left unless that expression’s value is null, in which case it evaluates and returns the expression on its right
+```dart
+print(1 ?? 3); // <-- Prints 1.
+print(null ?? 12); // <-- Prints 12.
 ```
 
 # Functional programming
