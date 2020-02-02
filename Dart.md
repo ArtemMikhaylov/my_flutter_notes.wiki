@@ -3,7 +3,7 @@
 * [Async](#async)
 * [Constructors](#constructors)
 * [Strings](#strings)
-* [Factory constructors](#factory-constructors)
+* [Factory constructors](#factory-constructor)
 
 
 # Access identifiers
