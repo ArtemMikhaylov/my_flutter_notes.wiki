@@ -224,6 +224,7 @@ myObject?.someProperty?.someMethod()
 ```
 
 # Collections
+https://dart.dev/codelabs/dart-cheatsheet#collection-literals
 ```dart
 final aListOfStrings = ['one', 'two', 'three'];
 final aSetOfStrings = {'one', 'two', 'three'};
@@ -238,6 +239,18 @@ var image = {
   'tags': ['saturn'],
   'url': '//path/to/saturn.jpg'
 };
+```
+Dart’s type inference can assign types to these variables for you. In this case, the inferred types are `List<String>`, `Set<String>`, and `Map<String, int>`.
+
+Or you can specify the type yourself:
+```dart
+final aListOfInts = <int>[];
+final aSetOfInts = <int>{};
+final aMapOfIntToDouble = <int, double>{};
+```
+Specifying types is handy when you initialize a list with contents of a subtype, but still want the list to be List<BaseType>:
+```dart
+final aListOfBaseType = <BaseType>[SubType(), SubType()]
 ```
 
 # Functional programming
