@@ -137,6 +137,53 @@ MyColor([this.red = 0, this.green = 0, this.blue = 0]);
 // or
 MyColor({this.red = 0, this.green = 0, this.blue = 0});
 ```
+Redirecting constructors.  A redirecting constructor’s body is empty. 
+```dart
+class Automobile {
+  String make;
+  String model;
+  int mpg;
+
+  // The main constructor for this class.
+  Automobile(this.make, this.model, this.mpg);
+
+  // Delegates to the main constructor.
+  Automobile.hybrid(String make, String model) : this(make, model, 60);
+
+  // Delegates to a named constructor
+  Automobile.fancyHybrid() : this.hybrid('Futurecar', 'Mark 2');
+}
+```
+Calling super constructors
+```dart
+class Foo {
+  Foo(int a, int b) {
+    //Code of constructor
+  }
+
+  Foo.named(int c, int d) {
+    //Code of named constructor
+  }
+}
+
+class Bar extends Foo {
+  Bar(int a, int b) : super(a, b);
+}
+
+class Baz extends Foo {
+  Baz(int c, int d) : super.named(c, d);  
+}
+```
+If you want to initialize instance variables in the subclass, the super() call must be last in an initializer list.
+```dart
+class CBar extends Foo {
+  int c;
+
+  CBar(int a, int b, int cParam) :
+    c = cParam,
+    super(a, b);
+}
+```
 
 # Initializer lists
 https://dart.dev/codelabs/dart-cheatsheet#initializer-lists
@@ -271,7 +318,7 @@ https://dart.dev/codelabs/dart-cheatsheet#exceptions
 throw Exception('Something bad happened.');
 throw 'Waaaaaaah!';
 ```
- Use the on keyword to filter for specific exceptions by type, and the catch keyword to get a reference to the exception object
+ Use the 'on' keyword to filter for specific exceptions by type, and the catch keyword to get a reference to the exception object
 ```dart
 try {
   breedMoreLlamas();
