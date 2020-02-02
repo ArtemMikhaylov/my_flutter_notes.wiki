@@ -2,6 +2,7 @@
 * [Access identifiers](#access-identifiers)
 * [Async](#async)
 * [Constructors](#constructors)
+* [Strings](#strings)
 
 
 # Access identifiers
