@@ -114,6 +114,8 @@ class PilotedCraft extends Spacecraft with Piloted {
 }
 ```
 
+# Interfaces
+
 Dart has no interface keyword. Instead, all classes implicitly define an interface. 
 Therefore, you can implement any class.
 ```dart
@@ -193,3 +195,10 @@ try {
 //or
 "Can't create $type."
 ```
+
+# Functional programming
+In functional programming you can do things like:
+* Pass functions as arguments.
+* Assign a function to a variable.
+* Deconstruct a function that takes multiple arguments into a sequence of functions that each take a single argument (also called currying).
+* Create a nameless function that can be used as a constant value (also called a lambda expression; lambda expressions were added to Java in the JDK 8 release).
