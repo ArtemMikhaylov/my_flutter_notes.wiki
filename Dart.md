@@ -4,6 +4,7 @@
 * [Constructors](#constructors)
 * [Strings](#strings)
 * [Factory constructors](#factory-constructor)
+* [Functional programming](#functional-programming)
 
 
 # Access identifiers
@@ -197,8 +198,23 @@ try {
 ```
 
 # Functional programming
-In functional programming you can do things like:
+In functional programming you can do things like [link](https://codelabs.developers.google.com/codelabs/from-java-to-dart/#5):
 * Pass functions as arguments.
 * Assign a function to a variable.
 * Deconstruct a function that takes multiple arguments into a sequence of functions that each take a single argument (also called currying).
 * Create a nameless function that can be used as a constant value (also called a lambda expression; lambda expressions were added to Java in the JDK 8 release).
+
+In Dart, even functions are objects and have a type, Function.
+
+The following example uses imperative (not functional-style) code:
+```dart
+//'a' * length - yeah, you can do that, as result 'a' will be in this place of a string a 'length' times!
+String scream(int length) => "A${'a' * length}h!";
+
+main() {
+  final values = [1, 2, 3, 5, 10, 50];
+  for (var length in values) {
+    print(scream(length));
+  }
+}
+```
