@@ -5,6 +5,7 @@
 * [Strings](#strings)
 * [Factory constructors](#factory-constructor)
 * [Null-aware operators](#null-aware-operators)
+* [Collections](#collections)
 * [Functional programming](#functional-programming)
 
 
@@ -24,13 +25,7 @@ What is good about it, is if you will decide to make variable private, and add a
 * If you know that a variable's value won't change, you can use `final` instead of `var`
 
 
-Map in dart? 
-```dart
-var image = {
-  'tags': ['saturn'],
-  'url': '//path/to/saturn.jpg'
-};
-```
+
 For each cycle?
 ```dart
 for (var object in flybyObjects) {
@@ -226,6 +221,23 @@ myObject?.someProperty
 //                if(myObject.someProperty != null) 
 //                    myObject.someProperty.someMethod();
 myObject?.someProperty?.someMethod()
+```
+
+# Collections
+```dart
+final aListOfStrings = ['one', 'two', 'three'];
+final aSetOfStrings = {'one', 'two', 'three'};
+final aMapOfStringsToInts = {
+  'one': 1,
+  'two': 2,
+  'three': 3,
+};
+```
+```dart
+var image = {
+  'tags': ['saturn'],
+  'url': '//path/to/saturn.jpg'
+};
 ```
 
 # Functional programming
