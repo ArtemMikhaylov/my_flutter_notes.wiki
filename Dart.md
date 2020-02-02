@@ -2,11 +2,12 @@
 * [Access identifiers](#access-identifiers)
 * [Variables](#variables)
 * [Optional parameters](#optional-parameters)
+* [Strings](#strings)
 * [Async](#async)
 * [Exceptions](#exceptions)
 * [interfaces](#interfaces)
 * [Constructors](#constructors)
-* [Strings](#strings)
+* [Initializer lists](#initializer-lists)
 * [Factory constructors](#factory-constructor)
 * [Null-aware operators](#null-aware-operators)
 * [Collections](#collections)
@@ -150,6 +151,15 @@ Point.fromJson(Map<String, num> json)
   print('In Point.fromJson(): ($x, $y)');
 }
 ```
+The initializer list is also a handy place to put asserts, which run only during development:
+```dart
+NonNegativePoint(this.x, this.y)
+    : assert(x >= 0),
+      assert(y >= 0) {
+  print('I just made a NonNegativePoint: ($x, $y)');
+}
+```
+
 
 # Factory constructor
 So we create a subclass of `Shape` like we create a `Shape` with parameter. https://codelabs.developers.google.com/codelabs/from-java-to-dart/#3
