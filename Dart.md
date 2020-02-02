@@ -60,6 +60,14 @@ Instead of constructors overloading dart has named constructors:
   // Named constructor that forwards to the default one.
   Spacecraft.unlaunched(String name) : this(name, null);
 ```
+And coustructors with optional named parameters
+```dart
+Rectangle({this.origin = const Point(0, 0), this.width = 0, this.height = 0});
+```
+You have to supply optional parameters with default value. The specified default must be a compile-time constant.
+
+***
+
 ```dart
 class Orbiter extends Spacecraft {
   num altitude;
@@ -67,6 +75,8 @@ class Orbiter extends Spacecraft {
       : super(name, launchDate);
 }
 ```
+
+
 [Mixins](https://dart.dev/samples#mixins)
 
 Добавляет к классу методы и функции другого класса
