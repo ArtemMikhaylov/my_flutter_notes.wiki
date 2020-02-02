@@ -1,5 +1,7 @@
 **Page navigation**
 * [Access identifiers](#access-identifiers)
+* [Variables](#variables)
+* [Optional parameters](#optional-parameters)
 * [Async](#async)
 * [interfaces](#interfaces)
 * [Constructors](#constructors)
