@@ -185,6 +185,19 @@ class CBar extends Foo {
 }
 ```
 
+If your class produces objects that never change, you can make these objects compile-time constants. 
+```dart 
+class ImmutablePoint {
+  const ImmutablePoint(this.x, this.y);
+
+  final int x;
+  final int y;
+
+  static const ImmutablePoint origin =
+      ImmutablePoint(0, 0);
+}
+```
+
 # Initializer lists
 https://dart.dev/codelabs/dart-cheatsheet#initializer-lists
 
