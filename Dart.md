@@ -427,6 +427,42 @@ Specifying types is handy when you initialize a list with contents of a subtype,
 final aListOfBaseType = <BaseType>[SubType(), SubType()]
 ```
 
+https://dart.dev/codelabs/iterables#what-is-an-iterable
+
+`List `and `Set `are `Iterable`; A `Map `uses a different data structure internally. Elements of a `Map `can also be read as `Iterable `objects by using the map’s `entries `or `values `property.
+
+```dart
+//creating List of int with Iterable reference to it
+Iterable<int> iterable = [1, 2, 3];
+//this is not possible!
+int value = iterable[1];
+//this is possible
+int value = iterable.elementAt(1);
+```
+Reading elements using a for-in loop.
+```dart
+  for (var element in iterable) {
+    print(element);
+  }
+  //(Iterator: An object used by for-in to read elements from an Iterable object.)
+```
+Using `firstWhere()` to find the first element that satisfies certain conditions
+```dart
+//This method requires you to pass a predicate
+//(“predicate” just means a function that return true or false.)
+//As an expression: The test code has one line that uses arrow syntax (=>).
+String element = iterable.firstWhere((element) => element.length > 5);
+//As a block: The test code has multiple 
+//lines between brackets and a return statement.
+items.firstWhere((element) {
+  return element.length > 5;
+})1;
+//As a function: The test code is in an external function 
+//that’s passed to the firstWhere() method as a parameter.
+items.firstWhere(predicate);
+```
+
+
 # Functional programming
 In functional programming you can do things like [link](https://codelabs.developers.google.com/codelabs/from-java-to-dart/#5):
 * Pass functions as arguments.
