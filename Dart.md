@@ -461,7 +461,14 @@ items.firstWhere((element) {
 //that’s passed to the firstWhere() method as a parameter.
 items.firstWhere(predicate);
 ```
-
+If no element satisfies the test predicate and the `orElse` parameter isn’t provided, then `firstWhere()` `throws `a `StateError`.
+```dart
+//using orElse parameter
+  items.firstWhere(
+    (element) => element.length > 10,
+    orElse: () => 'None!',
+  );
+```
 
 # Functional programming
 In functional programming you can do things like [link](https://codelabs.developers.google.com/codelabs/from-java-to-dart/#5):
