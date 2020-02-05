@@ -469,6 +469,21 @@ If no element satisfies the test predicate and the `orElse` parameter isn’t pr
     orElse: () => 'None!',
   );
 ```
+Checking conditions
+```dart
+return items.every((element) => element.length >= 5);
+//which is equivalent to this
+for (var item in items) {
+  if (item.length < 5) {
+    return false;
+  }
+}
+return true;
+```
+Similar to `every`:  `any`:
+```dart
+items.any((element) => element.contains('a'))
+```
 
 # Functional programming
 In functional programming you can do things like [link](https://codelabs.developers.google.com/codelabs/from-java-to-dart/#5):
