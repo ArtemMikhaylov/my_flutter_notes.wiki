@@ -9,12 +9,15 @@ We invoke some native asynchronous method which returns a value. So we get a cal
 A future can be in one of two states: uncompleted or completed.
 
 IMPORTANT: despite that returning type is declared as Future, we don't return a Future in 
-the method. We return value. But from outside function actually returns `Future`.  
+the method. We return result value. But from outside function actually returns `Future`.  
 
 It's like we pass a callback object to an asynchronous method. 
 But here async method returns callback object itself at once and then executes code inside its body, 
 and the body returns a value that callback expects, passing it to the callback.   
 ```dart
+//Future instance it's aka operation instance, with returned type. 
+//and function body it's aka execution code of operation itself
+//not straight forward from old Java world, but I guess very handy once you get used to it
 Future<String> reportUserRole() async {
   var username = await fetchRole();
   return 'User role: $username';
