@@ -13,7 +13,7 @@ the method. We return value. But from outside function actually returns `Future`
 
 It's like we pass a callback object to an asynchronous method. 
 But here async method returns callback object itself at once and then executes code inside its body, 
-and the body returns a value that callback expects, passing it to the callback. SO CRAZY!   
+and the body returns a value that callback expects, passing it to the callback.   
 ```dart
 Future<String> reportUserRole() async {
   var username = await fetchRole();
