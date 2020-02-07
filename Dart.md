@@ -279,6 +279,9 @@ class MockSpaceship implements Spacecraft {
 ```
 # Async
 https://dart.dev/samples#async
+https://dart.dev/codelabs/async-await
+
+
 
 С использованием async await подхода
 ```dart
