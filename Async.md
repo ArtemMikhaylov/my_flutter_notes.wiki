@@ -6,3 +6,4 @@ We invoke some native asynchronous method which returns a value. So we get a cal
   /// Checks if Bluetooth functionality is turned on
   Future<bool> get isOn => _channel.invokeMethod('isOn').then<bool>((d) => d);
 ```
+A future can be in one of two states: uncompleted or completed.
