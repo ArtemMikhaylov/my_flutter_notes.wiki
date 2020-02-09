@@ -13,7 +13,10 @@ the method. We return result value. But from outside function actually returns `
 
 It's like we pass a callback object to an asynchronous method. 
 But here async method returns callback object itself at once and then executes code inside its body, 
-and the body returns a value that callback expects, passing it to the callback.   
+and the body returns a value that callback expects, passing it to the callback. 
+
+ the async function executes only until it encounters its first await expression (details). Then it returns a Future object, resuming execution only after the await expression completes.
+  
 ```dart
 //Future instance it's aka operation instance, with returned type. 
 //and function body it's aka execution code of operation itself
