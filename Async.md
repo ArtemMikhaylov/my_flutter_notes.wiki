@@ -31,3 +31,5 @@ Future<String> reportLogins() async {
   return 'Total number of logins: $logins';
 }
 ```
+
+* `Future.delayed( ...`  похоже что усыпляет текущий поток, хотя это не точно
