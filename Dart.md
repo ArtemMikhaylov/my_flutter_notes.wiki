@@ -14,6 +14,11 @@
 * [Functional programming](#functional-programming)
 * [Cascades](#cascades)
 
+# Equals
+https://api.dart.dev/stable/2.7.1/dart-core/Object/operator_equals.html
+`==` - The default behavior for all Objects is to return true if and only if this and other are the same object.
+If a subclass overrides the equality operator it should override the hashCode method as well to maintain consistency.
+https://api.dart.dev/stable/2.7.1/dart-core/Object/hashCode.html
 
 # Access identifiers
 * everything is **public** by default
