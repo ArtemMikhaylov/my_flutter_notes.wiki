@@ -20,6 +20,8 @@ https://api.dart.dev/stable/2.7.1/dart-core/Object/operator_equals.html
 If a subclass overrides the equality operator it should override the hashCode method as well to maintain consistency.
 https://api.dart.dev/stable/2.7.1/dart-core/Object/hashCode.html
 
+https://stackoverflow.com/a/18428776/3165400
+
 # Access identifiers
 * everything is **public** by default
 * private is prefix `_` to the name
