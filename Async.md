@@ -36,4 +36,9 @@ Future<String> reportLogins() async {
 }
 ```
 
-* `Future.delayed( ...`  похоже что усыпляет текущий поток, хотя это не точно. Точнее видимо усыпляет поток побочный на длительность delayed, а текущий поток просто ведет себя словно там стоит await , и возвращат Future в текущей функции. Как можно было сделать такой крайне неочевидный язык ? 
+```dart
+final myFuture = http.get('some_url');
+myFuture.then((resp) {
+    //it's a callback when future is done
+});
+```
