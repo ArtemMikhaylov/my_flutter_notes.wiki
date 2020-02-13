@@ -1,4 +1,6 @@
-I don't understand, if it runs asynchronously, why the isolate name and process id are the same? It seems like it just creates a new event an passes it to the scheduler of the current isolate. Is it so? 
+https://youtu.be/OTS-ap9_aXc?t=194  - "later, it runs the function asynchronously.
+
+I don't understand, if it runs asynchronously, why the isolate name and process id are the same? It seems like it just creates a new event an passes it to the scheduler of the current isolate. Is it so? And maybe I just don't use term asynchronously right?  
 ```dart
 /*
 the output will be:
