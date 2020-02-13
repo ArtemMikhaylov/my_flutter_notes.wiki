@@ -1,3 +1,27 @@
+I don't understand, if it runs asynchronously, why the isolate name and process id are the same? 
+```dart
+/*
+the output will be:
+I/flutter (25763): done with main
+I/flutter (25763): main: isolate main; process: 25763
+I/flutter (25763): Creating the future
+I/flutter (25763): inFuture: isolate main; process: 25763
+*/
+    final myFuture = Future(() {
+      print('Creating the future');
+      String currentIsolate = Isolate.current.debugName;
+      print('inFuture: isolate $currentIsolate; process: $process');
+      return 12;
+    });
+
+    print('done with main');
+
+    int process = pid;
+    String currentIsolate = Isolate.current.debugName;
+    print('main: isolate $currentIsolate; process: $process');
+```
+
+
 * [Callback in Dart](https://medium.com/@codinghive.dev/how-to-implement-call-back-function-in-dart-66bdf8c8ca3c)
 
 A `Future `represents a computation that doesn’t complete immediately. Where a normal function returns the result, an asynchronous function returns a `Future`, which will eventually contain the result. The future will tell you when the result is ready.
