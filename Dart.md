@@ -333,6 +333,7 @@ Stream<String> report(Spacecraft craft, Iterable<String> objects) async* {
 
 # Exceptions
 * https://dart.dev/guides/language/language-tour#exceptions
+* https://dart.dev/guides/libraries/library-tour#exceptions
 * https://dart.dev/codelabs/dart-cheatsheet#exceptions
 * https://dart.dev/guides/language/effective-dart/usage#error-handling
 
