@@ -1,4 +1,5 @@
 **Page navigation**
+* [Equals](#equals)
 * [Access identifiers](#access-identifiers)
 * [Variables](#variables)
 * [Optional parameters](#optional-parameters)
