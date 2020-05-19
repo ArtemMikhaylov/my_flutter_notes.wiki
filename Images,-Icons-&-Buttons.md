@@ -32,6 +32,17 @@ Image.asset('images/logo.png'),
 
 See also: [Image (Flutter Widget of the Week)](https://www.youtube.com/watch?v=7oIAs-0G4mw)
 
+### Scale types
+```dart
+Image.network(
+  photoUrl,
+  fit: BoxFit.cover,
+)
+```
+Android ScaleType and BoxFit should match like this:
+https://stackoverflow.com/a/49121328/3165400
+
+
 # Icons
 Flutter has the set of material icons that you can use
 ```dart
