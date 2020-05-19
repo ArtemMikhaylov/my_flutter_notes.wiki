@@ -7,3 +7,8 @@ _**Source:**_ [Docs: Where do I store strings? How do I handle localization?](ht
 
 
 [Flutter docs: Internationalizing Flutter apps](https://flutter.dev/docs/development/accessibility-and-localization/internationalization)
+
+You can always lookup an app’s current locale with `Localizations.localeOf()`:
+```dart
+Locale myLocale = Localizations.localeOf(context);
+```
