@@ -1,0 +1,6 @@
+
+Flutter has basic support for accessibility on Android, though this feature is a work in progress.
+
+Flutter developers are encouraged to use the [intl package](https://pub.dev/packages/intl) for internationalization and localization.
+
+Source: [Docs: Where do I store strings? How do I handle localization?](https://flutter.dev/docs/get-started/flutter-for/android-devs#where-do-i-store-strings-how-do-i-handle-localization)
