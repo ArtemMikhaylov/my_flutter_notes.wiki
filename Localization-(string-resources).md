@@ -4,6 +4,8 @@ So far the best step by step tutorial I found [Localizely: Flutter localization 
 If `S.of(context)` returns null, make sure you have no a `MaterialApp` widget inside other one `MaterialApp`. Also there's a problem when you try to use `S.of(context)` in `MaterialApp` widget itself, where you set up localizations.
 
 # IOS
+For ios there's some aditional actions required using xcode:
+
 https://flutter.dev/docs/development/accessibility-and-localization/internationalization#appendix-updating-the-ios-app-bundle
 
 
