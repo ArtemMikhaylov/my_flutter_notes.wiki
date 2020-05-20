@@ -1,3 +1,8 @@
 # Firestore
 
 * If you type a string with `new line` symbols `\n` into Firestore field, then in Flutter you'll receive `\\n`. To present string correctly in UI you can rechange all `\\n` with `\n`: `info = info.replaceAll('\\n', '\n');`
+
+### Localization
+* https://stackoverflow.com/questions/54090699/how-to-properly-structure-localized-content-in-cloud-firestore
+* https://stackoverflow.com/questions/23802834/multilingual-data-modeling-on-mongodb
+* https://stackoverflow.com/questions/15729830/how-to-achieve-localisation-with-nosql
