@@ -45,7 +45,8 @@ I/flutter (23585): inFuture: isolate main; process: 23585
     }
     print('main: isolate ${Isolate.current.debugName}; process: $pid');
 ```
-Executes just after. Not wait one second more, cause it is already at least 2 seconds passed after Future task was placed to queue.
+
+In next example the future operation executes just after. Doesn't wait one second more, cause it is already at least 2 seconds passed after Future task was placed to queue.
 ```dart
 /*  )
 I/flutter (23585): main: isolate main; process: 23585
