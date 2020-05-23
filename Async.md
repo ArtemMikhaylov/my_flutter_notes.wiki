@@ -5,6 +5,7 @@
 # Future
 * https://youtu.be/OTS-ap9_aXc 
 
+### Explained from old android java point of view
 Here are some examples:
 
 We put a function (a task) in the constructor of `Future`, and this task is added to the queue of current `Isolate` (Thread). Then, when previous tasks in the queue (in this case only a running one) are done, this one executes in the same thread. It is similar to `Handler.post(new Runnable() { public void run() {}})` in android java. But the `Future` is not the same as `Handler`!
