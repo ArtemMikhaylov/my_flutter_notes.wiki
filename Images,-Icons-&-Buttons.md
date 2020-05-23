@@ -42,6 +42,25 @@ Image.network(
 Android ScaleType and BoxFit should match like this:
 https://stackoverflow.com/a/49121328/3165400
 
+### Image from network with loading indicator and fade in effect
+[Flutter docs Cookbook: Fade in images with a placeholder](https://flutter.dev/docs/cookbook/images/fading-in-images)
+
+`kTransparentImage` -[trasparent image pluging](https://pub.dev/packages/transparent_image) needed 
+```dart
+Stack(
+  children: <Widget>[
+    Center(child: CircularProgressIndicator()),
+    Container(
+      child: FadeInImage.memoryNetwork(
+        placeholder: kTransparentImage,
+        image: src,
+        fit: BoxFit.cover,
+      ),
+    ),
+  ],
+);
+```
+
 
 # Icons
 Flutter has the set of material icons that you can use
