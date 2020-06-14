@@ -4,7 +4,7 @@
 
 If a `Widget` in widgets tree is the same type as the old one, the Element (either Stateless or Stateful) stays right where it is, e.g. it is not recreating but just updates itself with new Widget.
 
-If a `StatefullWidget` rebuilds itself (e.g. `setState` was called in some parent `StatefullWidget`), then if the widget is the same type in widgets tree, the `State` object won't be recreated too.
+If a `StatefullWidget` rebuilds itself (e.g. `setState` was called in `State` of some parent `StatefullWidget`), then if the widget is the same type in widgets tree, the `State` object won't be recreated too.
 
 There is `didUpdateWidget(MyHomePage oldWidget)` method in the `State` object, which you can override if you want to know if its Widget was recreated.
 
