@@ -13,9 +13,10 @@ For example, as I understand, `AnimatedContainer` uses this method to animate it
 
 
 ***
+* [When to Use Keys - Flutter Widgets 101 Ep. 4](https://www.youtube.com/watch?v=kn0EOS-ZiIc) comments:
 
+For example with changing colors of two squares, stateless squares work like expected, because while elements aren't recreating, they update themselves with new widgets with new color values. When we change example by making squares stateful, it stops working, because not only elements stay the same, but their states as well, which preserve color values. But if we provide squares with keys, then all work again. Cause this time since keys are different, the elements and states for stateful widgets will be recreated (not sure about elements though).
 
-* [When to Use Keys - Flutter Widgets 101 Ep. 4](https://www.youtube.com/watch?v=kn0EOS-ZiIc)
 
 
 * [AnimatedSwitcher (Flutter Widget of the Week)](https://www.youtube.com/watch?v=2W7POjFb88g&vl=en)
