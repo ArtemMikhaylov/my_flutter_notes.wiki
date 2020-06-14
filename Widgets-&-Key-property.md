@@ -8,6 +8,8 @@ If a `StatefullWidget` rebuilds itself (e.g. `setState` was called in `State` of
 
 There is `didUpdateWidget(MyHomePage oldWidget)` method in the `State` object, which you can override if you want to know if its Widget was recreated.
 
+***
+
 
 * [When to Use Keys - Flutter Widgets 101 Ep. 4](https://www.youtube.com/watch?v=kn0EOS-ZiIc)
 
