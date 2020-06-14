@@ -10,12 +10,13 @@ There is `didUpdateWidget(MyHomePage oldWidget)` method in the `State` object, w
 
 For example, as I understand, `AnimatedContainer` uses this method to animate itself from one config to another with animation (from old widget representation to new), without this element would update itself immediately from old values to new ones.
 
-
-
 ***
+
 * [When to Use Keys - Flutter Widgets 101 Ep. 4](https://www.youtube.com/watch?v=kn0EOS-ZiIc) comments:
 
 For example with changing colors of two squares, stateless squares work like expected, because while elements aren't recreating, they update themselves with new widgets with new color values. When we change example by making squares stateful, it stops working, because not only elements stay the same, but their states as well, which preserve color values. But if we provide squares with keys, then all work again. Cause this time since keys are different, the elements with their state objects will be actually rechanged.
+
+When we wrap our squares with `Padding` widgets, squares won't be exchanged, but new ones will be created, because it is local keys, and Flutter searches for rechange in the level of a tree this widget belongs. Flutter doesn't find the `Element` with the same key as in the new Widget, so Flutter creates a new one with a new State.
 
 
 
