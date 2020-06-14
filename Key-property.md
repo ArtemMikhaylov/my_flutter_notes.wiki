@@ -8,5 +8,4 @@
 
 `Widgets` is a blueprint for `Elements`, if `state` of `StatefullWidget` changes (e.g. `setState` method was called), then it marks `Element` as dirty, and on the next frame of the Graphic interface, `StatefullWidget` rebuilds its children (e.g. `Widget build(BuildContext context)` method will be called). 
 
-
-If a `Widget` in widgets tree is the same
+If a `Widget` in widgets tree is the same type as the old one, the Stateless Element stays right where it is (what about Statefull?), e.g. it is not recreating, but just updates itself with new Widget. 
