@@ -25,6 +25,7 @@ When we wrap our squares with `Padding` widgets, squares won't be exchanged, but
 * PageStorageKey
 * GlobalKey - allow Widgets to change parents anywhere in your app without losing state. Or they can be used to access information about another widget in a completely different part of the widget tree. 
 
+***
 
 * [AnimatedSwitcher (Flutter Widget of the Week)](https://www.youtube.com/watch?v=2W7POjFb88g&vl=en)
 
