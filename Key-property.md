@@ -6,7 +6,7 @@
 "If the new widget you switching in is the same type as previous widget. Don't forget to set the 'key' property, to get that animation."
 
 
-`Widgets` it's blueprint for `Elements`, if `state` of `StatefullWidget` changes (e.g. `setState` method was called), then it marks `Element` as dirty, and on the next frame of the Graphic interface, `StatefullWidget` rebuilds its children (e.t. `Widget build(BuildContext context)` method will be called). 
+`Widgets` is a blueprint for `Elements`, if `state` of `StatefullWidget` changes (e.g. `setState` method was called), then it marks `Element` as dirty, and on the next frame of the Graphic interface, `StatefullWidget` rebuilds its children (e.g. `Widget build(BuildContext context)` method will be called). 
 
 
 If a `Widget` in widgets tree is the same
