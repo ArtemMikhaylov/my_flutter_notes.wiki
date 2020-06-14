@@ -6,7 +6,10 @@ If a `Widget` in widgets tree is the same type as the old one, the Element (eith
 
 If a `StatefullWidget` rebuilds itself (e.g. `setState` was called in `State` of some parent `StatefullWidget`), then if the widget is the same type in widgets tree, the `State` object won't be recreated too.
 
-There is `didUpdateWidget(MyHomePage oldWidget)` method in the `State` object, which you can override if you want to know if its Widget was recreated.
+   There is `didUpdateWidget(MyHomePage oldWidget)` method in the `State` object, which you can override if you want to know if its Widget was recreated. 
+   For example, as I understand, `AnimatedContainer` uses this method to animate itself from one config to another with animation (from old widget representation to new), without this element would update itself immediately from old values to new ones.
+
+
 
 ***
 
