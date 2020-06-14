@@ -18,6 +18,12 @@ For example with changing colors of two squares, stateless squares work like exp
 
 When we wrap our squares with `Padding` widgets, squares won't be exchanged, but new ones will be created, because it is local keys, and Flutter searches for rechange in the level of a tree this widget belongs. Flutter doesn't find the `Element` with the same key as in the new Widget, so Flutter creates a new one with a new State.
 
+**Key types**:
+* ValueKey
+* ObjectKey
+* UniqueKey
+* PageStorageKey
+* GlobalKey - allow Widgets to change parents anywhere in your app without losing state. Or they can be used to access information about another widget in a completely different part of the widget tree. 
 
 
 * [AnimatedSwitcher (Flutter Widget of the Week)](https://www.youtube.com/watch?v=2W7POjFb88g&vl=en)
