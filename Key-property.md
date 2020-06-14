@@ -10,4 +10,4 @@
 
 If a `Widget` in widgets tree is the same type as the old one, the Stateless Element stays right where it is (what about Statefull?), e.g. it is not recreating, but just updates itself with new Widget.
 
-If a `StatefullWidget` rebuilds itself (e.t. `setState` was called in some parent `StatefullWidget`), then if the widget is the same type in tree place, the State object doesn't recreates (it is not clear what is State object?  is it about `StatefullWidgetState` object? or some other object that holds to Element ?  And what about Element itself? Is it not recreates too?)
+If a `StatefullWidget` rebuilds itself (e.g. `setState` was called in some parent `StatefullWidget`), then if the widget is the same type in tree place, the State object doesn't recreates (it is not clear what is State object?  is it about `StatefullWidgetState` object? or some other object that holds to Element ?  And what about Element itself? Is it not recreates too?)
