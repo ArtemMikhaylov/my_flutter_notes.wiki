@@ -276,7 +276,8 @@ class PilotedCraft extends Spacecraft with Piloted {
 }
 ```
 
-# Interfaces
+# Interfaces & Abstract classes
+https://dart.dev/guides/language/language-tour#abstract-classes
 
 Dart has no interface keyword. Instead, all classes implicitly define an interface. 
 Therefore, you can implement any class.
