@@ -6,7 +6,7 @@
 * [Strings](#strings)
 * [Async](#async)
 * [Exceptions](#exceptions)
-* [interfaces](#interfaces-&-abstract-classes)
+* [Interfaces & Abstract classes](#interfaces--abstract-classes)
 * [Constructors](#constructors)
 * [Initializer lists](#initializer-lists)
 * [Factory constructors](#factory-constructor)
