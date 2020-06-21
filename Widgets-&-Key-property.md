@@ -31,4 +31,15 @@ When we wrap our squares with `Padding` widgets, squares won't be exchanged, but
 
 "If the new widget you switching in is the same type as the previous widget. Don't forget to set the 'key' property, to get that animation."
 
+***
 
+If you want to use keys in your widget, don't forget to pass them to super constructor
+```dart
+class MyWidget extends StatefulWidget {
+
+  MyWidget({Key key}) : super(key: key);
+
+  @override
+  _MyWidgetState createState() => _MyWidgetState();
+}
+```
