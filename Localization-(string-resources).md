@@ -1,5 +1,5 @@
 
-So far the best step by step tutorial I found [Localizely: Flutter localization workflow streamlined](https://localizely.com/flutter-localization-workflow/) - with intl pacakge, intl plugging. Also they offer some service for translating resources that worth to check out. 
+So far the best step by step tutorial I found [Localizely: Flutter localization workflow streamlined](https://localizely.com/flutter-localization-workflow/) - with intl pacakge, intl plugging. Also they offer some service for translating resources that worth to check out. One more good article [How to Internationalize a Flutter App Using intl and intl_translation](https://phrase.com/blog/posts/how-to-internationalize-a-flutter-app/)
 
 If `S.of(context)` returns null, make sure you have no a `MaterialApp` widget inside other one `MaterialApp`. Also there's a problem when you try to use `S.of(context)` in `MaterialApp` widget itself, where you set up localizations.
 
