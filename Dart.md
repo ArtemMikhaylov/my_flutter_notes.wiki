@@ -502,6 +502,21 @@ Similar to `every`:  `any`:
 items.any((element) => element.contains('a'))
 ```
 
+## Map
+
+```Dart
+/**
+* Returns the value for the given [key] or null if [key] is not in the map.
+*
+* Some maps allow keys to have `null` as a value.
+* For those maps, a lookup using this operator cannot distinguish between a
+* key not being in the map and the key having a `null` value.
+* Methods like [containsKey] or [putIfAbsent] can be used if the distinction
+* is important.
+*/
+V operator [](Object key);
+```
+
 # Functional programming
 In functional programming you can do things like [link](https://codelabs.developers.google.com/codelabs/from-java-to-dart/#5):
 * Pass functions as arguments.
