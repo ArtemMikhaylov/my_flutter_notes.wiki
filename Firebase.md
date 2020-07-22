@@ -30,4 +30,5 @@
 
 # Firebase Storage
 
+* Listening to changes on file or directory isn't possible.
 * `listFiles` [function](https://firebase.google.com/docs/storage/android/list-files), которая выводит список файлов дирректории - не реализована во Flutter плагине. Issue открыты уже год. [раз](https://github.com/FirebaseExtended/flutterfire/issues/83), [два](https://github.com/FirebaseExtended/flutterfire/pull/232)
