@@ -7,6 +7,12 @@
 ```dart
     Firestore db = Firestore.instance;
 
+    db.collection('someCollection').document('someDocument').snapshots()
+        .listen((DocumentSnapshot snapshot) {
+        
+    });
+
+    //example with users collection base on firebase auth 
     db.collection('users').document(firebaseUser.uid).snapshots()
         .listen((DocumentSnapshot snapshot) {
         
