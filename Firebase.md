@@ -30,4 +30,4 @@
 
 # Firebase Storage
 
-* listFiles function  (https://firebase.google.com/docs/storage/android/list-files), которая выводит список файлов в дирректории - не реализована во Flutter плагине. Issue открыто уже год. https://github.com/FirebaseExtended/flutterfire/issues/83,  https://github.com/FirebaseExtended/flutterfire/pull/232
+* `listFiles` [function](https://firebase.google.com/docs/storage/android/list-files), которая выводит список файлов дирректории - не реализована во Flutter плагине. Issue открыты уже год. [раз](https://github.com/FirebaseExtended/flutterfire/issues/83), [два](https://github.com/FirebaseExtended/flutterfire/pull/232)
