@@ -1,5 +1,6 @@
 **Page navigation**
-* [Firestore](Firestore)
+* [Firestore](#firestore)
+* [Firebase storage](#firebase-storage)
 
 # Firestore
 
