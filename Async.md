@@ -79,11 +79,11 @@ waits 3 more seconds
 I/flutter (23585): start cycling 1581593522458
 I/flutter (23585): done with main at: 1581593525469
 I/flutter (23585): main: isolate main; process: 23585
-I/flutter (23585): Creating the future delayed 1sec: 1581593528463
+I/flutter (23585): Executing the future delayed: 1581593528463
 I/flutter (23585): inFuture: isolate main; process: 23585
 */
     final myFuture = Future.delayed(new Duration(seconds: 6),() {
-      print('Creating the future delayed 1sec: ${DateTime.now().millisecondsSinceEpoch}');
+      print('Executing the future delayed: ${DateTime.now().millisecondsSinceEpoch}');
       int process = pid;
       String currentIsolate = Isolate.current.debugName;
       print('inFuture: isolate $currentIsolate; process: $process');
