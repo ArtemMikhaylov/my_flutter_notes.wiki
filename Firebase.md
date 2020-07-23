@@ -31,4 +31,6 @@
 # Firebase Storage
 
 * Listening to changes on file or directory isn't possible.
+* It is not possible to construct url to file, you have to request it asynchronously (probably network request to firebase server) using `reference.getDownloadURL()` [Stackoverflow answer](https://stackoverflow.com/a/38793227/3165400). For native android though there's some integration with Glide library (google for `Firebase UI`) which probably hide this logic. 
+
 * `listFiles` [function](https://firebase.google.com/docs/storage/android/list-files), которая выводит список файлов дирректории - не реализована во Flutter плагине. Issue открыты уже год. [раз](https://github.com/FirebaseExtended/flutterfire/issues/83), [два](https://github.com/FirebaseExtended/flutterfire/pull/232)
