@@ -144,3 +144,22 @@ myFuture.then((resp) {
     //it's a callback when future is done
 });
 ```
+
+# Other experiments
+
+```dart
+ //Создается два отдельных исполняющих кода
+  //если вызов метода делать с задержкой в 3 секунды со значениями 1 , 2
+  //то через 5 секуд выведется value: 1 d: 2,
+  // и еще через 3 (т.е. через 5 после второго вызова)  value: 2 d: 2
+
+  int d = 0;
+
+  void checkAsync(int value) async {
+    d = value;
+    int v = value;
+    await Future.delayed(Duration(seconds: 5));
+
+    _log('value: $v d: $d');
+  }
+```
