@@ -4,6 +4,7 @@
 
 # Firestore
 
+* [Why I Switched Away From Google Firestore. Medium. aug 2020.](https://medium.com/swlh/why-i-switched-away-from-google-firestore-and-will-never-go-back-e34cafb733b), look up answers too.
 * If you type a string with `new line` symbols `\n` into Firestore field using Firebase consol, then in Flutter you'll receive `\\n`. To present string correctly in UI you can rechange all `\\n` with `\n`: `info = info.replaceAll('\\n', '\n');`
 
 ## Listen to changes of document
