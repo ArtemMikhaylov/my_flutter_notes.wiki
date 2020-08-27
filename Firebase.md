@@ -7,7 +7,9 @@
 
 ## Apple sign in
 
-Юзер может авторизироваться анонимно (с помощью кнопки "Hide my email" в процессе авторизации). Приложению в таком случае предоставляется рандомный email связанный с Apple ID. Приложение должно при этом выполнять определенные требования [Comply with Apple anonymized data requirements](https://firebase.google.com/docs/auth/ios/apple#comply-with-apple-anonymized-data-requirements), вот некоторые из них: 
+Юзер может авторизироваться анонимно (с помощью кнопки [Hide my email](https://support.apple.com/en-us/HT210425) в процессе авторизации). Приложению в таком случае предоставляется рандомный email связанный с Apple ID. Судя по всему письма на юзеру отправленные на этот имэйл будут доставлены только для зарегестрированных ящиков приложения в apple консоли разработчика. 
+
+Приложение должно при этом выполнять определенные требования [Comply with Apple anonymized data requirements](https://firebase.google.com/docs/auth/ios/apple#comply-with-apple-anonymized-data-requirements), вот некоторые из них: 
 
 This includes obtaining any required user consent before you associate any directly identifying personal information with an anonymized Apple ID:
 
