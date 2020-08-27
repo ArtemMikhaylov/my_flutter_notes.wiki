@@ -1,6 +1,26 @@
 **Page navigation**
+* [Firebase auth](#firebase-auth)
 * [Firestore](#firestore)
 * [Firebase storage](#firebase-storage)
+
+# Firebase auth
+
+## Apple sign in
+
+* clear apple sign in usage in apps: [Manage the apps you use with Sign in with Apple](https://support.apple.com/en-us/HT210426)
+
+***
+
+Юзер может авторизироваться анонимна (с помощью кнопки "Hide my email" в процессе авторизации). Приложению в таком случае предоставляется рандомный email связанный с Apple ID. Приложение должно при этом выполнять определенные требования [Comply with Apple anonymized data requirements](https://firebase.google.com/docs/auth/ios/apple#comply-with-apple-anonymized-data-requirements), вот некоторые из них: 
+
+This includes obtaining any required user consent before you associate any directly identifying personal information with an anonymized Apple ID:
+
+* Link an email address to an anonymized Apple ID or vice versa.
+* Link a phone number to an anonymized Apple ID or vice versa
+* Link a non-anonymous social credential (Facebook, Google, etc) to an anonymized Apple ID or vice versa.
+
+
+
 
 # Firestore
 
