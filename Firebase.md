@@ -7,9 +7,6 @@
 
 ## Apple sign in
 
-* clear apple sign in usage in apps: [Manage the apps you use with Sign in with Apple](https://support.apple.com/en-us/HT210426)
-
-***
 Юзер может авторизироваться анонимно (с помощью кнопки "Hide my email" в процессе авторизации). Приложению в таком случае предоставляется рандомный email связанный с Apple ID. Приложение должно при этом выполнять определенные требования [Comply with Apple anonymized data requirements](https://firebase.google.com/docs/auth/ios/apple#comply-with-apple-anonymized-data-requirements), вот некоторые из них: 
 
 This includes obtaining any required user consent before you associate any directly identifying personal information with an anonymized Apple ID:
@@ -20,7 +17,9 @@ This includes obtaining any required user consent before you associate any direc
 
 ***
 
-Если пользователь авторизуется второй раз, то доступ к кнопке "Hide email" ему уже не предоставляется. Если в первый раз он авторизовался анонимно, то в этот раз он заходит именно с этим же анонимным имэйлом. Если же напротив, не анонимно, то соответственно заходит со своим имэйлом. 
+* clear apple sign in usage in apps: [Manage the apps you use with Sign in with Apple](https://support.apple.com/en-us/HT210426)
+
+Если пользователь авторизуется второй раз, то доступ к кнопке "Hide email" ему уже не предоставляется. Если в первый раз он авторизовался анонимно, то в этот раз он заходит именно с этим же анонимным имэйлом. Если же напротив, не анонимно, то соответственно заходит со своим имэйлом. Если например в первый раз авторизироваться анонимно, в последющем отчистить приложение от использвания apple sign in в настройках на iphone, и затем (кнопка "Hide email" становится доступна) авторизироваться уже не анонимно, то авторизация все равно проходит как анонимного пользователя, email не привязывается в firebase console, т.е. не появляется два связанных аккаунта - один анонимный apple, и другой с потой. В консоли firebase по прежнему один анонимный. Однако например, если сначала автризироваться как не анонимный, затем удалить свой аккаунт в firibase и отчистить apple sign in в настройках, то следующая авторизации пройдет уже соответственно включенной/выключенной опции "Hide email". 
 
 
 
