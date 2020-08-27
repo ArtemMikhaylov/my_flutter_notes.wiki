@@ -15,6 +15,8 @@ This includes obtaining any required user consent before you associate any direc
 * Link a phone number to an anonymized Apple ID or vice versa
 * Link a non-anonymous social credential (Facebook, Google, etc) to an anonymized Apple ID or vice versa.
 
+Вопрос в том, относится ли это только к линкованию аккаунтов? т.е. елси мы используем логику подтверждения телефона/email, т.е. firebase процедуру линкования аккаунтов разных провайдеров. Или в целом просто вбитие любой такой информации? Скорее всего речь идет именно о линковании аккаунтов, более точно нужно видимо смотреть в документации Apple. 
+
 ***
 
 * clear apple sign in usage in apps: [Manage the apps you use with Sign in with Apple](https://support.apple.com/en-us/HT210426)
